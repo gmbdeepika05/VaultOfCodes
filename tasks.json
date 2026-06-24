@@ -1,0 +1,26 @@
+[
+    {
+        "title": "python",
+        "description": "variables",
+        "category": "education it",
+        "completed": false
+    },
+    {
+        "title": "java",
+        "description": "strings",
+        "category": "it",
+        "completed": false
+    },
+    {
+        "title": "sql",
+        "description": "create and delete",
+        "category": "cse",
+        "completed": false
+    },
+    {
+        "title": "c++",
+        "description": "arrays",
+        "category": "cse22",
+        "completed": false
+    }
+]
